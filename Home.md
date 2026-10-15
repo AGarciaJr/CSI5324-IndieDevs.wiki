@@ -23,7 +23,7 @@ Use cases:
 Use cases:
 * Admin - Suspend artist account
 * Fan - Comment on artwork
-* Admin - Review artist verification application
+* Admin - Approve artist verification application
 
 #### Alex Garcia (Project Librarian)
 Use cases:
