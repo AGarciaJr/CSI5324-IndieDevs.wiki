@@ -35,3 +35,5 @@ Use cases:
 
 [Trello](https://trello.com/b/me4L5Vl0/indiedev)
 [GitHub](https://github.com/AGarciaJr/CSI5324-IndieDevs)
+
+[Zip file](https://github.com/AGarciaJr/CSI5324-IndieDevs/blob/garrett_ui2/zip/CSI5324-IndieDevs-main.zip)
