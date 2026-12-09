@@ -58,5 +58,5 @@ William: Implemented three Fan use cases in the frontend and backend: Follow Art
 [Trello](https://trello.com/b/me4L5Vl0/indiedev)
 [GitHub](https://github.com/AGarciaJr/CSI5324-IndieDevs)
 
-[Design Documentation]()
+[Design Documentation](https://github.com/gan-orgil0130/CSI5324-IndieDevs/blob/main/Documentation/General/.output/team_doc_template.pdf)
 [Implementation Package](https://github.com/AGarciaJr/CSI5324-IndieDevs/releases/tag/1.0)
