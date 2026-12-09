@@ -40,4 +40,4 @@ Use cases:
 [GitHub](https://github.com/AGarciaJr/CSI5324-IndieDevs)
 
 [Design Documentation]()
-[Implementation Package]()
+[Implementation Package](https://github.com/AGarciaJr/CSI5324-IndieDevs/blob/main/linked_wiki_files/CSI5324-IndieDevs.zip)
